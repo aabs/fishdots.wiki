@@ -9,4 +9,4 @@ Under the hood, it makes use of [fish shell's](https://fishshell.com/) eventing 
 [![asciicast](https://asciinema.org/a/317693.svg)](https://asciinema.org/a/317693)
 
 
-[Getting Started]()
+[Getting Started](https://github.com/aabs/fishdots/wiki/Getting-started)
