@@ -1,0 +1,1 @@
+The config file loader is loosely based on the UNIX boot system (SystemD) that works its way up through various levels of configuration.
