@@ -11,6 +11,7 @@ What you get with the [core framework](https://github.com/aabs/fishdots) is a st
 * [Getting Started](https://github.com/aabs/fishdots/wiki/Getting-started)
 * [Using fishdots](https://github.com/aabs/fishdots/wiki/Using-fishdots)
 * [Handling dotfiles](https://github.com/aabs/fishdots/wiki/Handling-dotfiles)
+* [Installing and Managing Plugins](https://github.com/aabs/fishdots/wiki/Installing-and-Managing-Plugins.md)
 * [Plugins](https://github.com/aabs/fishdots/wiki/plug-ins)
 * [Machine specific configurations](https://github.com/aabs/fishdots/wiki/Machine-specific-configurations)
 * [How config files are loaded](https://github.com/aabs/fishdots/wiki/How-config-files-are-loaded)
