@@ -23,27 +23,19 @@ What you get with the [core framework](https://github.com/aabs/fishdots) is a st
 
 As a loader framework, there's not much you can do with fishdots on its own, but FD is designed to be extended, see the section on the loader to see how you can extend it easily. There are a few standard plugins that might get you started:
 
-<div style=""float:left>
+<div style="width: 100%">
+
+<div style="float:left">
 
 * checklist
 * clipboard
 * crm
 * devdirs
 * fd idea
-* git
-* k8s
-* kafka
-* kops
-* lob
 
 </div>
-<div style=""float:left>
+<div style="float:left">
 
-* checklist
-* clipboard
-* crm
-* devdirs
-* fd idea
 * git
 * k8s
 * kafka
@@ -52,39 +44,25 @@ As a loader framework, there's not much you can do with fishdots on its own, but
 
 </div>
 
-
-<table style="width:100%; border: 0px">
-<tr>
-<td style="vertical-align: top; ">
+<div style="float:left">
 
 * checklist
 * clipboard
 * crm
 * devdirs
 * fd idea
+
+</div>
+<div style="float:left">
+
 * git
 * k8s
 * kafka
 * kops
 * lob
 
-</td>
-<td style="vertical-align: top; ">
-
-* nixos
-* notes
-* problem
-* projects
-* sparql
-* tech
-* timekeeping
-* tmux
-* todo
-* transcript
-
-</td>
-</tr>
-<table>
+</div>
+</div>
 
 to see a list of plugin git URLs, so you can create your own bulk plugin loader spec, see the [plugins](https://github.com/aabs/fishdots/wiki/Plug-ins) page.
 
