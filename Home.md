@@ -25,9 +25,9 @@ As a loader framework, there's not much you can do with fishdots on its own, but
 
 
 
-
-
-<div style="width: 25%; float: left">
+<table>
+<tr>
+<td>
 
 * checklist
 * clipboard
@@ -35,8 +35,8 @@ As a loader framework, there's not much you can do with fishdots on its own, but
 * devdirs
 * git
 
-</div>
-<div style="width: 25%; float: left">
+</td
+<td>
 
 * idea
 * k8s
@@ -45,9 +45,9 @@ As a loader framework, there's not much you can do with fishdots on its own, but
 * lob
 
 
-</div>
+</td
 
-<div style="width: 25%; float: left">
+<td>
 
 * nixos
 * notes
@@ -55,8 +55,8 @@ As a loader framework, there's not much you can do with fishdots on its own, but
 * projects
 * sparql
 
-</div>
-<div style="width: 25%; float: left">
+</td
+<td>
 
 * tech
 * timekeeping
@@ -64,8 +64,9 @@ As a loader framework, there's not much you can do with fishdots on its own, but
 * todo
 * transcript
 
-</div>
-
+</td
+</tr>
+</table>
 to see a list of plugin git URLs, so you can create your own bulk plugin loader spec, see the [plugins](https://github.com/aabs/fishdots/wiki/Plug-ins) page.
 
 ## How do I make it my own?
