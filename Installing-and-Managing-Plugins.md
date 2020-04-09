@@ -7,19 +7,19 @@ Tools to help manage fishdots plugins
 
 plugin <command> [options] [args]
 
-plugin help         Display help for command note
-plugin home         go to the root of the plugins collection
-plugin ls           list all plugins
-plugin sync         save plugins and push to origin
-plugin install      install a plugin
-plugin installfrom  install all plugins in file supplied
-plugin uninstall    uninstall a plugin
+plugin help     Display help for command plugin
+plugin home     switch to plugin home folder
+plugin ls       list all installed plugins
+plugin sync     save and push any changes to the plugin
+plugin install  install a plugin
+plugin installfrom      install all plugins in file supplied
+plugin uninstall        uninstall a plugin
 ```
 
 
 ### `plugin help`
 
-Display help for command note
+Display help for command plugin
 
 ### `plugin home`         
 
@@ -43,7 +43,7 @@ uninstall a plugin
 
 ### `plugin sync <commit msg>`
 
-**for plugin developers**
+NB: **for plugin developers**
 
 save your plugins and push them to their origins
 
