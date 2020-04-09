@@ -17,31 +17,31 @@ plugin uninstall    uninstall a plugin
 ```
 
 
-## `plugin help`
+### `plugin help`
 
 Display help for command note
 
-## `plugin home`         
+### `plugin home`         
 
 Go to the root of the plugins collection
 
-## `plugin ls`
+### `plugin ls`
 
 Pretty lists of all plugins in the main plugins folder 
 
-## `plugin install <git URL>`
+### `plugin install <git URL>`
 
 install a plugin
 
-## `plugin installfrom <file path>`
+### `plugin installfrom <file path>`
 
 install all plugins in file supplied
 
-## `plugin uninstall <name>`    
+### `plugin uninstall <name>`    
 
 uninstall a plugin
 
-## `plugin sync <commit msg>`
+### `plugin sync <commit msg>`
 
 **for plugin developers**
 
