@@ -10,9 +10,9 @@ What you get with the core framework is a structured way of loading config files
 
 As a loader framework, there's not much you can do with fishdots on its own, but FD is designed to be extended, see the section on the loader to see how you can extend it easily. There are a few standard plugins that might get you started:
 
-<table>
+<table style="width:100%;border: 0px">
 <tr>
-<td>
+<td style="vertical-align: top;">
 
 * checklist
 * clipboard
@@ -24,11 +24,11 @@ As a loader framework, there's not much you can do with fishdots on its own, but
 * kafka
 * kops
 * lob
-* nixos
 
 </td>
-<td>
+<td style="vertical-align: top;">
 
+* nixos
 * notes
 * problem
 * projects
@@ -45,7 +45,7 @@ As a loader framework, there's not much you can do with fishdots on its own, but
 
 to see a list of plugin git URLs, so you can create your own bulk plugin loader spec, see the [plugins](https://github.com/aabs/fishdots/wiki/Plug-ins) page.
 
-## How do i make it my own?
+## How do I make it my own?
 
 ## What plugins are available?
 
