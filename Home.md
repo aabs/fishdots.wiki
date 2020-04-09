@@ -4,7 +4,7 @@ Welcome to *FishDots*!
 
 A fish shell [dotfile](https://en.wikipedia.org/wiki/Hidden_file_and_hidden_directory#Unix_and_Unix-like_environments) and plugin framework. It started out as a simple system to load dotfiles, but over time it has morphed into a system based around plugins that allows unlimited extensibility.
 
-What you get with the core framework is a structured way of loading config files and plugins. Find out more about the loader [here](https://github.com/aabs/fishdots/wiki/How-config-files-are-loaded).
+What you get with the [core framework](https://github.com/aabs/fishdots) is a structured way of loading config files and plugins. Find out more about the loader [here](https://github.com/aabs/fishdots/wiki/How-config-files-are-loaded).
 
 ### Contents
 
@@ -22,6 +22,36 @@ What you get with the core framework is a structured way of loading config files
 ## What can I do with it?
 
 As a loader framework, there's not much you can do with fishdots on its own, but FD is designed to be extended, see the section on the loader to see how you can extend it easily. There are a few standard plugins that might get you started:
+
+<div style=""float:left>
+
+* checklist
+* clipboard
+* crm
+* devdirs
+* fd idea
+* git
+* k8s
+* kafka
+* kops
+* lob
+
+</div>
+<div style=""float:left>
+
+* checklist
+* clipboard
+* crm
+* devdirs
+* fd idea
+* git
+* k8s
+* kafka
+* kops
+* lob
+
+</div>
+
 
 <table style="width:100%; border: 0px">
 <tr>
