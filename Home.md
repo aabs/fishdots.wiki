@@ -35,7 +35,7 @@ As a loader framework, there's not much you can do with fishdots on its own, but
 * devdirs
 * git
 
-</td
+</td>
 <td>
 
 * idea
@@ -44,9 +44,7 @@ As a loader framework, there's not much you can do with fishdots on its own, but
 * kops
 * lob
 
-
-</td
-
+</td>
 <td>
 
 * nixos
@@ -55,7 +53,7 @@ As a loader framework, there's not much you can do with fishdots on its own, but
 * projects
 * sparql
 
-</td
+</td>
 <td>
 
 * tech
@@ -64,9 +62,10 @@ As a loader framework, there's not much you can do with fishdots on its own, but
 * todo
 * transcript
 
-</td
+</td>
 </tr>
 </table>
+
 to see a list of plugin git URLs, so you can create your own bulk plugin loader spec, see the [plugins](https://github.com/aabs/fishdots/wiki/Plug-ins) page.
 
 ## How do I make it my own?
