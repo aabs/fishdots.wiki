@@ -25,7 +25,7 @@ As a loader framework, there's not much you can do with fishdots on its own, but
 
 
 
-<table>
+<table style="border: 0px">
 <tr>
 <td style="width: 25%">
 
