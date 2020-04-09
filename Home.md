@@ -23,8 +23,6 @@ What you get with the [core framework](https://github.com/aabs/fishdots) is a st
 
 As a loader framework, there's not much you can do with fishdots on its own, but FD is designed to be extended, see the section on the loader to see how you can extend it easily. There are a few standard plugins that might get you started:
 
-<div style="width: 100%">
-
 <div style="float:left">
 
 * checklist
@@ -61,7 +59,6 @@ As a loader framework, there's not much you can do with fishdots on its own, but
 * kops
 * lob
 
-</div>
 </div>
 
 to see a list of plugin git URLs, so you can create your own bulk plugin loader spec, see the [plugins](https://github.com/aabs/fishdots/wiki/Plug-ins) page.
