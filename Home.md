@@ -6,16 +6,26 @@ A fish shell [dotfile](https://en.wikipedia.org/wiki/Hidden_file_and_hidden_dire
 
 What you get with the core framework is a structured way of loading config files and plugins. Find out more about the loader [here](https://github.com/aabs/fishdots/wiki/How-config-files-are-loaded).
 
-[Getting Started](https://github.com/aabs/fishdots/wiki/Getting-started)
+### Contents
 
+* [Getting Started](https://github.com/aabs/fishdots/wiki/Getting-started)
+* [Using fishdots](https://github.com/aabs/fishdots/wiki/Using-fishdots)
+* [Handling dotfiles](https://github.com/aabs/fishdots/wiki/Handling-dotfiles)
+* [Plugins](https://github.com/aabs/fishdots/wiki/plug-ins)
+* [Machine specific configurations](https://github.com/aabs/fishdots/wiki/Machine-specific-configurations)
+* [How config files are loaded](https://github.com/aabs/fishdots/wiki/How-config-files-are-loaded)
+* [Creating your own plug in](https://github.com/aabs/fishdots/wiki/Creating-your-own-plug-in)
+* [Creating commands](https://github.com/aabs/fishdots/wiki/Creating-commands)
+* [Standard environment variables](https://github.com/aabs/fishdots/wiki/Standard-environment-variables)
+* [Standard utility functions](https://github.com/aabs/fishdots/wiki/Standard-utility-functions)
 
 ## What can I do with it?
 
 As a loader framework, there's not much you can do with fishdots on its own, but FD is designed to be extended, see the section on the loader to see how you can extend it easily. There are a few standard plugins that might get you started:
 
-<table style="width:100%;border: 0px">
+<table style="width:100%; border: 0px">
 <tr>
-<td style="vertical-align: top;">
+<td style="vertical-align: top; ">
 
 * checklist
 * clipboard
@@ -29,7 +39,7 @@ As a loader framework, there's not much you can do with fishdots on its own, but
 * lob
 
 </td>
-<td style="vertical-align: top;">
+<td style="vertical-align: top; ">
 
 * nixos
 * notes
