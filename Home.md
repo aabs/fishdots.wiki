@@ -27,7 +27,7 @@ As a loader framework, there's not much you can do with fishdots on its own, but
 
 <table>
 <tr>
-<td>
+<td style="width: 25%">
 
 * checklist
 * clipboard
@@ -36,7 +36,7 @@ As a loader framework, there's not much you can do with fishdots on its own, but
 * git
 
 </td>
-<td>
+<td style="width: 25%">
 
 * idea
 * k8s
@@ -45,7 +45,7 @@ As a loader framework, there's not much you can do with fishdots on its own, but
 * lob
 
 </td>
-<td>
+<td style="width: 25%">
 
 * nixos
 * notes
@@ -54,7 +54,7 @@ As a loader framework, there's not much you can do with fishdots on its own, but
 * sparql
 
 </td>
-<td>
+<td style="width: 25%">
 
 * tech
 * timekeeping
