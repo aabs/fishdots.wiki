@@ -6,7 +6,7 @@ A fish shell [dotfile](https://en.wikipedia.org/wiki/Hidden_file_and_hidden_dire
 
 What you get with the [core framework](https://github.com/aabs/fishdots) is a structured way of loading config files and plugins. Find out more about the loader [here](https://github.com/aabs/fishdots/wiki/How-config-files-are-loaded).
 
-### Contents
+### Links and Guides
 
 * [Getting Started](https://github.com/aabs/fishdots/wiki/Getting-started)
 * [Using fishdots](https://github.com/aabs/fishdots/wiki/Using-fishdots)
@@ -19,11 +19,22 @@ What you get with the [core framework](https://github.com/aabs/fishdots) is a st
 * [Standard environment variables](https://github.com/aabs/fishdots/wiki/Standard-environment-variables)
 * [Standard utility functions](https://github.com/aabs/fishdots/wiki/Standard-utility-functions)
 
+## Installation
+
+Installation is really easy.  Just run this on the command line.  Make sure you have [fish shell](https://fishshell.com/) installed first.
+
+```shell
+curl -skLq bit.ly/fishdots_install | fish
+```
+
+Here's what happens when you install FD and pull down your plugins.
+
+[![asciicast](https://asciinema.org/a/317693.svg)](https://asciinema.org/a/317693)
+
+
 ## What can I do with it?
 
 As a loader framework, there's not much you can do with fishdots on its own, but FD is designed to be extended, see the section on the loader to see how you can extend it easily. There are a few standard plugins that might get you started:
-
-
 
 <table style="border: 0px">
 <tr>
@@ -70,11 +81,10 @@ to see a list of plugin git URLs, so you can create your own bulk plugin loader 
 
 ## How do I make it my own?
 
-## What plugins are available?
+I recommend that you start by:
 
-Under the hood, it uses of [fish shell's](https://fishshell.com/) eventing mechanism to allow extensibility to events, and many key pieces of functionality are scheduled through events. That means you can hook into those events to provide your own additional functionality. For example, it use it to keep transcripts of what I do, or to push events through to IFTTT to allow easy CLI tweeting.
-
-## Installation
-
-[![asciicast](https://asciinema.org/a/317693.svg)](https://asciinema.org/a/317693)
+2. Create a [plugin loader spec](https://github.com/aabs/fishdots/wiki/Loading-Plugins.md) to bring down all of your favourite plugins
+1. Create a [local config file](https://github.com/aabs/fishdots/wiki/Machine-specific-configurations)
+2. Create your own repo of symlinks and dotfiles, then hook them up to the local config file
+3. [Create](https://github.com/aabs/fishdots/wiki/Creating-your-own-plug-in) a plugin to simplify your workflow, and use a  [command](https://github.com/aabs/fishdots/wiki/Creating-commands) to make it nice to learn
 
