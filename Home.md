@@ -23,24 +23,9 @@ What you get with the [core framework](https://github.com/aabs/fishdots) is a st
 
 As a loader framework, there's not much you can do with fishdots on its own, but FD is designed to be extended, see the section on the loader to see how you can extend it easily. There are a few standard plugins that might get you started:
 
-<div style="float:left">
 
-* checklist
-* clipboard
-* crm
-* devdirs
-* fd idea
 
-</div>
-<div style="float:left">
 
-* git
-* k8s
-* kafka
-* kops
-* lob
-
-</div>
 
 <div style="float:left">
 
@@ -48,16 +33,36 @@ As a loader framework, there's not much you can do with fishdots on its own, but
 * clipboard
 * crm
 * devdirs
-* fd idea
+* git
 
 </div>
 <div style="float:left">
 
-* git
+* idea
 * k8s
 * kafka
 * kops
 * lob
+
+
+</div>
+
+<div style="float:left">
+
+* nixos
+* notes
+* problem
+* projects
+* sparql
+
+</div>
+<div style="float:left">
+
+* tech
+* timekeeping
+* tmux
+* todo
+* transcript
 
 </div>
 
