@@ -30,13 +30,13 @@ NB: **Deprecated - scheduled for removal**
 
 Display the menu for fishdots.  This command is not needed any more now the command tooling has matured.
 
-### `fishdots save`   
+### `fishdots save "commit msg"`   
 
 NB: **for fishdots developers**
 
 Save any changes to your local instance of fishdots to git
 
-### `fishdots sync`   
+### `fishdots sync "commit msg"`   
 
 Save any changes to your local instance of fishdots to git and push to origin
 
