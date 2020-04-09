@@ -5,11 +5,13 @@ There are two core commands; [`fishdots`](https://github.com/aabs/fishdots/wiki/
 ## Useful Functions
 
 * [Standard Logging Functions](https://github.com/aabs/fishdots/wiki/Standard-Logging-Functions)
-* [Searching Finding-and Selecting](https://github.com/aabs/fishdots/wiki/Searching-Finding-and-Selecting)
+* [Searching, Finding-and Selecting](https://github.com/aabs/fishdots/wiki/Searching-Finding-and-Selecting)
+
+## Miscellaneous Functions
 
 ### `mcd <path>`
 
-Creates a folder and then goes into that folder
+Creates a folder and then goes into that folder (short for "`m`kdir then `cd`" )
 
 ### `pubkey`
 
