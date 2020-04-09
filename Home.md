@@ -2,7 +2,7 @@ Welcome to *FishDots*!
 
 ## What is Fishdots?
 
-A fish shell [dotfile](https://en.wikipedia.org/wiki/Hidden_file_and_hidden_directory#Unix_and_Unix-like_environments) and plugin framework. It started out as a simple system to load dotfiles, but over time it has morphed into a system based around plugins that allows unlimited extensibility.
+A fish shell [dotfile](https://en.wikipedia.org/wiki/Hidden_file_and_hidden_directory#Unix_and_Unix-like_environments) and plugin framework. Initially a simple system to load dotfiles; over time it has morphed into a well-structured system based around plugins allowing unlimited and easy extensibility.  Follow the links below to see just how easy it is to use and extend.
 
 What you get with the [core framework](https://github.com/aabs/fishdots) is a structured way of loading config files and plugins. Find out more about the loader [here](https://github.com/aabs/fishdots/wiki/How-config-files-are-loaded).
 
