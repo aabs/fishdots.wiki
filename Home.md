@@ -6,6 +6,9 @@ A fish shell [dotfile](https://en.wikipedia.org/wiki/Hidden_file_and_hidden_dire
 
 What you get with the core framework is a structured way of loading config files and plugins. Find out more about the loader [here](https://github.com/aabs/fishdots/wiki/How-config-files-are-loaded).
 
+[Getting Started](https://github.com/aabs/fishdots/wiki/Getting-started)
+
+
 ## What can I do with it?
 
 As a loader framework, there's not much you can do with fishdots on its own, but FD is designed to be extended, see the section on the loader to see how you can extend it easily. There are a few standard plugins that might get you started:
@@ -51,7 +54,7 @@ to see a list of plugin git URLs, so you can create your own bulk plugin loader 
 
 Under the hood, it uses of [fish shell's](https://fishshell.com/) eventing mechanism to allow extensibility to events, and many key pieces of functionality are scheduled through events. That means you can hook into those events to provide your own additional functionality. For example, it use it to keep transcripts of what I do, or to push events through to IFTTT to allow easy CLI tweeting.
 
-[![asciicast](https://asciinema.org/a/317693.svg)](https://asciinema.org/a/317693)
+## Installation
 
-[Getting Started](https://github.com/aabs/fishdots/wiki/Getting-started)
+[![asciicast](https://asciinema.org/a/317693.svg)](https://asciinema.org/a/317693)
 
