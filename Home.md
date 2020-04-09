@@ -27,7 +27,7 @@ As a loader framework, there's not much you can do with fishdots on its own, but
 
 
 
-<div style="float:left">
+<div style="width: 25%; float: left">
 
 * checklist
 * clipboard
@@ -36,7 +36,7 @@ As a loader framework, there's not much you can do with fishdots on its own, but
 * git
 
 </div>
-<div style="float:left">
+<div style="width: 25%; float: left">
 
 * idea
 * k8s
@@ -47,7 +47,7 @@ As a loader framework, there's not much you can do with fishdots on its own, but
 
 </div>
 
-<div style="float:left">
+<div style="width: 25%; float: left">
 
 * nixos
 * notes
@@ -56,7 +56,7 @@ As a loader framework, there's not much you can do with fishdots on its own, but
 * sparql
 
 </div>
-<div style="float:left">
+<div style="width: 25%; float: left">
 
 * tech
 * timekeeping
